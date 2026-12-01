@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Dastgeer\'s Expenses</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_wealth">Salary &amp; Invest</string>
+    <string name="add_expense_cta">Add Expense</string>
+    <string name="add_salary_cta">Add Salary</string>
+    <string name="add_investment_cta">Add Investment</string>
+    <string name="monthly_summary">Monthly Summary</string>
+    <string name="monthly_chart">Monthly Chart</string>
+    <string name="categories_title">Expense Categories</string>
+    <string name="recent_entries">Recent Entries</string>
+    <string name="empty_month_title">No entries yet this month</string>
+    <string name="empty_month_subtitle">Tap Add Expense below to log your first household expense, salary, or investment.</string>
+    <string name="currency_picker_title">Select Currency</string>
+</resources>

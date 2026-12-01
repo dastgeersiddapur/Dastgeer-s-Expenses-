@@ -1,0 +1,6 @@
+{
+  "name": "Dastgeer's Expenses",
+  "description": "Track monthly household expenses, salary, and investments with colorful categories, monthly charts, and a clean dark mode interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
